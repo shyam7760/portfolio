@@ -1,0 +1,22 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero-img {
+  width: 180px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+section {
+  padding: 60px 0;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link {
+  margin-left: 15px;
+  font-weight: 600;
+}
